@@ -17,18 +17,43 @@
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
-body{background:var(--void);color:var(--parchment);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;}
+body{background:var(--void);color:var(--parchment);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;padding-top:32px;}
 a{color:var(--ember-lt);}
 img{display:block;max-width:100%;}
 
 /* ─── masthead ─── */
-.masthead{position:sticky;top:0;z-index:1000;height:44px;background:var(--void-2);border-bottom:1px solid var(--hair);
-  display:flex;align-items:center;padding:0 1.2rem;gap:1.5rem;overflow-x:auto;}
-.masthead::-webkit-scrollbar{display:none;}
-.rel-logo{font-family:var(--display);font-style:italic;font-size:1.05rem;font-weight:600;color:var(--parchment);text-decoration:none;white-space:nowrap;}
-.rel-logo span{color:var(--ember);}
-.rel-nav-link{font-family:var(--ui);font-size:.64rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--smoke);text-decoration:none;transition:color .2s;white-space:nowrap;}
-.rel-nav-link:hover,.rel-nav-link.active{color:var(--jade);}
+.masthead{position:fixed;top:0;left:0;right:0;z-index:1000;height:32px;background:var(--void-2);border-bottom:1px solid var(--hair);
+  display:flex;align-items:center;padding:0 1.4rem;gap:1.5rem;}
+.logo{font-family:var(--display);font-style:italic;font-size:1.1rem;font-weight:600;color:var(--parchment);text-decoration:none;white-space:nowrap;}
+.logo span{color:var(--ember);}
+.nav-link{font-family:var(--ui);font-size:.6rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--smoke);text-decoration:none;transition:color .2s;white-space:nowrap;flex-shrink:0;}
+.nav-link:hover,.nav-link.active{color:var(--parchment);}
+.nav-group{position:relative;display:flex;align-items:center;height:100%;}
+.nav-group-btn{background:none;border:0;cursor:pointer;font-family:inherit;color:inherit;display:inline-flex;align-items:center;gap:.35rem;padding:0;}
+.nav-caret{width:0;height:0;border-left:3px solid transparent;border-right:3px solid transparent;border-top:4px solid currentColor;opacity:.7;}
+.nav-menu{display:none;position:absolute;top:100%;left:-.9rem;min-width:200px;padding:.4rem 0;
+  background:var(--void-2);border:1px solid var(--hair);border-top:1px solid rgba(201,149,47,.35);}
+.nav-group:hover .nav-menu,.nav-group.open .nav-menu,.nav-group:focus-within .nav-menu{display:block;}
+.nav-menu-link{display:block;padding:.45rem .9rem;font-family:var(--ui);font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--smoke);text-decoration:none;white-space:nowrap;}
+.nav-menu-link:hover,.nav-menu-link:focus{color:var(--parchment);background:rgba(236,226,207,.05);outline:none;}
+.nav-menu-link.active{color:var(--ember);}
+.nav-burger{display:none;background:none;border:0;cursor:pointer;align-items:center;gap:.45rem;padding:0;margin-left:auto;
+  font-family:var(--ui);color:var(--smoke);font-size:.6rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+.nav-burger-icon{width:14px;height:10px;position:relative;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor;}
+.nav-burger-icon::after{content:'';position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%);}
+.nav-phone{display:none;}
+@media(max-width:760px){
+  .masthead .nav-link:not(.nav-burger),.masthead .nav-group{display:none !important;}
+  .nav-burger{display:inline-flex;}
+  .nav-phone.open{display:block;position:fixed;left:0;right:0;z-index:2000;overflow-y:auto;
+    background:var(--void-2);border-top:1px solid var(--ember);border-bottom:1px solid var(--hair);padding:.4rem 0 .8rem;}
+  .nav-phone-group{font-family:var(--ui);font-size:.55rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);opacity:.85;padding:.9rem 1.2rem .3rem;}
+  .nav-phone-link{display:block;font-family:var(--ui);font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--smoke);text-decoration:none;padding:.6rem 1.2rem;}
+  .nav-phone-link:hover,.nav-phone-link:focus{color:var(--parchment);background:rgba(255,255,255,.05);outline:none;}
+  .nav-phone-link.active{color:var(--ember);}
+}
 
 /* ─── hero ─── */
 .hero{position:relative;min-height:64vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--void);}
@@ -53,6 +78,8 @@ img{display:block;max-width:100%;}
 
 /* figure header */
 .fig-head{border:1px solid var(--hair);background:var(--void-2);padding:1.1rem 1.2rem;margin-bottom:1rem;}
+.fig-model-wrap{position:relative;margin-bottom:1rem;}
+.fig-model{width:100%;height:240px;background:#0b0908;border:1px solid var(--hair);display:block;--poster-color:transparent;}
 .fig-kicker{font-family:var(--rune);font-size:.55rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--jade);margin-bottom:.4rem;}
 .fig-name{font-family:var(--display);font-style:italic;font-size:1.9rem;font-weight:600;line-height:1;}
 .fig-name .grc{font-style:normal;color:var(--jade);font-size:1.3rem;margin-left:.5rem;}
@@ -329,15 +356,64 @@ footer a{color:var(--smoke);}
 <body>
 
 <header class="masthead">
-  <a class="rel-logo" href="index.html">arch<span>AI</span>ology</a>
-  <a class="rel-nav-link" href="index.html">Home</a>
-  <a class="rel-nav-link" href="map.html">Map</a>
-  <a class="rel-nav-link" href="religion.html">Religion</a>
-  <a class="rel-nav-link active" href="agora.html">Agora</a>
-  <a class="rel-nav-link" href="sky.html">Sky Archive</a>
-  <a class="rel-nav-link" href="linguistics.html">Linguistics</a>
-  <a class="rel-nav-link" href="inscriptions.html">Inscriptions</a>
+  <a href="index.html" class="logo">arch<span>AI</span>ology</a>
+  <a class="nav-link" href="index.html">Home</a>
+  <a class="nav-link" href="news.html">News</a>
+  <a class="nav-link" href="map.html">Atlas</a>
+  <a class="nav-link active" href="agora.html" aria-current="page">Living Agora</a>
+  <div class="nav-group">
+    <button class="nav-link nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-regions">Regions<span class="nav-caret" aria-hidden="true"></span></button>
+    <div class="nav-menu" id="nav-regions">
+      <a class="nav-menu-link" href="luwian.html">Anatolia</a>
+      <a class="nav-menu-link" href="maya_inscriptions.html">Mundo Maya</a>
+      <a class="nav-menu-link" href="minoans.html">Minoans</a>
+    </div>
+  </div>
+  <div class="nav-group">
+    <button class="nav-link nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-disciplines">Disciplines<span class="nav-caret" aria-hidden="true"></span></button>
+    <div class="nav-menu" id="nav-disciplines">
+      <a class="nav-menu-link" href="numismatics.html">Ancient Economy</a>
+      <a class="nav-menu-link" href="religion.html">Sacred Geography</a>
+      <a class="nav-menu-link" href="sky.html">Archaeoastronomy</a>
+      <a class="nav-menu-link" href="inscriptions.html">Epigraphy</a>
+      <a class="nav-menu-link" href="linguistics.html">Linguistics</a>
+      <a class="nav-menu-link" href="maritime.html">Maritime</a>
+      <a class="nav-menu-link" href="bioanthro.html">Bioanthropology</a>
+      <a class="nav-menu-link" href="lidar.html">LiDAR</a>
+    </div>
+  </div>
+  <div class="nav-group">
+    <button class="nav-link nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-more">More<span class="nav-caret" aria-hidden="true"></span></button>
+    <div class="nav-menu" id="nav-more">
+      <a class="nav-menu-link" href="games.html">Games</a>
+      <a class="nav-menu-link" href="conferences.html">Conferences</a>
+    </div>
+  </div>
+  <button class="nav-link nav-burger" type="button" aria-expanded="false" aria-controls="nav-phone"><span class="nav-burger-icon" aria-hidden="true"></span>Menu</button>
 </header>
+<nav class="nav-phone" id="nav-phone" aria-label="Site">
+  <div class="nav-phone-group">Explore</div>
+  <a class="nav-phone-link" href="index.html">Home</a>
+  <a class="nav-phone-link" href="news.html">News</a>
+  <a class="nav-phone-link" href="map.html">Atlas</a>
+  <a class="nav-phone-link active" href="agora.html" aria-current="page">Living Agora</a>
+  <div class="nav-phone-group">Regions</div>
+  <a class="nav-phone-link" href="luwian.html">Anatolia</a>
+  <a class="nav-phone-link" href="maya_inscriptions.html">Mundo Maya</a>
+  <a class="nav-phone-link" href="minoans.html">Minoans</a>
+  <div class="nav-phone-group">Disciplines</div>
+  <a class="nav-phone-link" href="numismatics.html">Ancient Economy</a>
+  <a class="nav-phone-link" href="religion.html">Sacred Geography</a>
+  <a class="nav-phone-link" href="sky.html">Archaeoastronomy</a>
+  <a class="nav-phone-link" href="inscriptions.html">Epigraphy</a>
+  <a class="nav-phone-link" href="linguistics.html">Linguistics</a>
+  <a class="nav-phone-link" href="maritime.html">Maritime</a>
+  <a class="nav-phone-link" href="bioanthro.html">Bioanthropology</a>
+  <a class="nav-phone-link" href="lidar.html">LiDAR</a>
+  <div class="nav-phone-group">More</div>
+  <a class="nav-phone-link" href="games.html">Games</a>
+  <a class="nav-phone-link" href="conferences.html">Conferences</a>
+</nav>
 
 <section class="hero">
   <div class="hero-bg"></div>
@@ -345,9 +421,10 @@ footer a{color:var(--smoke);}
   <div class="hero-inner">
     <div class="hero-eyebrow">The Living Agora · Ancient Intellectual Life</div>
     <h1 class="hero-title">Meet the thinkers where they spoke</h1>
-    <p class="hero-sub">Enter into conversation with figures of the ancient Aegean world — grounded in what
-      actually survives of them. Each answer marks its own footing: a surviving fragment, a modern
-      reconstruction, or an interpretation. The first to open the gate is Heraclitus of Ephesus.</p>
+    <p class="hero-sub">A living atlas of the ancient world of ideas. Walk the map where its thinkers were
+      born, trace the unbroken successions of its great schools — the Academy, the Lyceum, the Stoa, and the
+      Garden — stand in the libraries that kept their books, and speak with the philosophers themselves,
+      grounded in what actually survives of them. The first to answer is Heraclitus of Ephesus.</p>
   </div>
   <div class="hero-credit">Reconstruction of the Athenian Agora · illustrative</div>
 </section>
@@ -360,14 +437,16 @@ footer a{color:var(--smoke);}
     panel to the side. When he reasons past the evidence, he says so and marks it: <b>reconstruction</b>,
     <b>later reception</b>, or <b>speculation</b>. If your question runs past the surviving text, he will
     tell you that plainly rather than invent a source.</p>
-  <p>This is Phase&nbsp;2 of the project: one figure, text only. The grounding is the point.</p>
+  <p>Above, the atlas holds the rest of that world: its thinkers and the cities they came from, the
+    libraries that kept their books, and the lines of heads who led the Academy, the Lyceum, the Stoa,
+    and the Garden. Switch tabs to explore each. Heraclitus is the first to speak; more will follow.</p>
 </section>
 
 <section class="atlas-section" id="explore">
   <div class="atlas-section-head">
-    <div class="map-eyebrow">Where they spoke</div>
-    <h2 class="map-title">The Ionian &amp; Aegean world</h2>
-    <p class="atlas-section-sub">Twenty-five thinkers, poets, and historians, plotted at their birthplace
+    <div class="map-eyebrow" id="mapEyebrow">Where they spoke</div>
+    <h2 class="map-title" id="mapTitle">The Ionian &amp; Aegean world</h2>
+    <p class="atlas-section-sub" id="mapSub">Twenty-five thinkers, poets, and historians, plotted at their birthplace
       across the eastern Greek world. Click a place, then a figure — Heraclitus opens into the conversation below.</p>
   </div>
   <div style="text-align:center;">
@@ -457,6 +536,12 @@ footer a{color:var(--smoke);}
   <!-- main column -->
   <div class="main-col">
     <div class="fig-head" id="figHead"></div>
+    <div class="fig-model-wrap">
+      <model-viewer class="fig-model" src="3d_models/heraclitus.min.glb" camera-controls
+        shadow-intensity="1" exposure="0.9" interaction-prompt="none" alt="Heraclitus of Ephesus — 3-D model"></model-viewer>
+      <button class="lib-expand" title="Expand model" aria-label="Expand model"
+        onclick="window.openModelModal && window.openModelModal('3d_models/heraclitus.min.glb','Heraclitus of Ephesus')">⤢</button>
+    </div>
     <div class="chat">
       <div class="transcript" id="transcript"></div>
       <div class="prompts" id="prompts"></div>
@@ -2160,6 +2245,7 @@ footer a{color:var(--smoke);}
     document.getElementById('readModal').classList.add('open');
   }
   // ── Expandable model window: opens the GLB in a map-sized popup ────────────
+  window.openModelModal = openModelModal;
   function openModelModal(src, name){
     const big = document.getElementById('modelBig');
     if (!big) return;
@@ -2349,10 +2435,32 @@ footer a{color:var(--smoke);}
 
 
   // ── Mode switch: Thinkers | Libraries | Academy | Lyceum on the one map ───
+  const MODE_HEADERS = {
+    thinkers:  { eyebrow:'Where they spoke', title:'The Ionian &amp; Aegean world',
+      sub:'Twenty-five thinkers, poets, and historians, plotted at their birthplace across the eastern Greek world. Click a place, then a figure — Heraclitus opens into the conversation below.' },
+    libraries: { eyebrow:'Where knowledge was kept', title:'The great libraries',
+      sub:'Ancient libraries, archives, and findspots — their reconstructions, the evidence behind each one, and the texts it held, tagged by how securely they belong there. Click a site to step inside.' },
+    academy:   { eyebrow:"Plato's successors", title:'The heads of the Academy',
+      sub:"Every known head of Plato's Academy (387 BCE) and of the Neoplatonist school that revived it, numbered by succession and plotted at birthplace. Click a place, then a figure." },
+    lyceum:    { eyebrow:"Aristotle's successors", title:'The heads of the Lyceum',
+      sub:"The heads of Aristotle's Peripatetic school (335 BCE) and the later Peripatetics down to Alexander of Aphrodisias, numbered by succession and plotted at birthplace." },
+    stoa:      { eyebrow:"Zeno's successors", title:'The heads of the Stoa',
+      sub:'The heads of the Stoic school at Athens (c. 300 BCE), from Zeno of Citium to Panaetius, numbered by succession and plotted at birthplace.' },
+    garden:    { eyebrow:"Epicurus's successors", title:'The heads of the Garden',
+      sub:"The heads of Epicurus's Garden (306 BCE), from Epicurus to Patro, numbered by succession and plotted at birthplace. Three have no recorded birthplace and are not shown." },
+  };
+  function applyModeHeader(mode){
+    const m = MODE_HEADERS[mode]; if (!m) return;
+    const e = document.getElementById('mapEyebrow'), t = document.getElementById('mapTitle'), s = document.getElementById('mapSub');
+    if (e) e.innerHTML = m.eyebrow;
+    if (t) t.innerHTML = m.title;
+    if (s) s.innerHTML = m.sub;
+  }
   const SCHOOL_MODES = { academy:'dock-academy', lyceum:'dock-lyceum', stoa:'dock-stoa', garden:'dock-garden' };
   function setMode(mode){
     if (mode === currentMode) return;
     currentMode = mode;
+    applyModeHeader(mode);
     document.querySelectorAll('.mode-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-mode') === mode));
     ['dock-thinkers','dock-libraries','dock-academy','dock-lyceum','dock-stoa','dock-garden'].forEach(id => { const d=document.getElementById(id); if(d) d.style.display='none'; });
     if (agoraLayer) map.removeLayer(agoraLayer);
@@ -2385,6 +2493,39 @@ footer a{color:var(--smoke);}
 
 })();
 
+</script>
+<script>
+// Masthead dropdowns: tap/click to open (hover and keyboard focus handled in CSS)
+document.querySelectorAll('.nav-group-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    const g = btn.parentElement, open = !g.classList.contains('open');
+    document.querySelectorAll('.nav-group.open').forEach(x => { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); });
+    g.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open));
+    e.stopPropagation();
+  });
+});
+document.addEventListener('click', e => e.isTrusted && document.querySelectorAll('.nav-group.open').forEach(x => {
+  x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); }));
+</script>
+<script>
+// Phone menu: open under the bar, close on outside tap, Escape, or widening past the breakpoint
+(() => {
+  const btn = document.querySelector('.nav-burger'), panel = document.getElementById('nav-phone');
+  if (!btn || !panel) return;
+  const bar = btn.closest('.masthead');
+  const set = open => {
+    if (open) {
+      const top = Math.max(0, bar.getBoundingClientRect().bottom);
+      panel.style.top = top + 'px'; panel.style.maxHeight = (innerHeight - top) + 'px';
+    }
+    panel.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', e => { set(!panel.classList.contains('open')); e.stopPropagation(); });
+  panel.addEventListener('click', e => e.stopPropagation());
+  document.addEventListener('click', e => { if (e.isTrusted) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+  matchMedia('(min-width: 761px)').addEventListener('change', m => { if (m.matches) set(false); });
+})();
 </script>
 </body>
 </html>
