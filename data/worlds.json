@@ -1,0 +1,248 @@
+{
+ "about": "Editorial catalog for the ArchAIology Worlds pages. This is not the Oikoumene Registry and its statuses do not mean Registry publication. After editing, run: python3 scripts/build_worlds.py",
+ "worlds": [
+  {
+   "slug": "ek-balam",
+   "title": "Ek Balam",
+   "era": "CE",
+   "year": 800,
+   "astronomicalYear": 800,
+   "displayDate": "800 CE",
+   "dateNote": "A comparison view around 1000 CE is in development",
+   "region": "Yucatán, Mexico",
+   "period": "Classic Maya",
+   "status": "in-development",
+   "route": "/worlds/ek-balam/",
+   "summary": "A return to a remarkable Maya city three decades after archaeological mapping work in the 1990s. Explore a developing reconstruction of the Acropolis, monumental architecture, plazas and surrounding settlement, with a comparative view of the site around 1000 CE under development.",
+   "action": "View reconstruction",
+   "seo": {
+    "title": "Ek Balam, 800 CE | ArchAIology Worlds",
+    "description": "Explore an AI-assisted reconstruction of Ek Balam, Yucatán, led by John Carlton, who participated in the site's archaeological mapping in 1994–95."
+   },
+   "image": {
+    "src": "/assets/worlds/ek-balam/acropolis.webp",
+    "small": "/assets/worlds/ek-balam/acropolis-800.webp",
+    "alt": "The red and white Acropolis of Ek Balam rising behind a wide plaza with a few people crossing it, in the 3D reconstruction",
+    "caption": "Development screenshot of the Acropolis, December 2026. Colors are partly conjectural."
+   },
+   "shareImage": "/assets/worlds/ek-balam/share.jpg",
+   "walkthrough": {
+    "url": "/worlds/ek-balam/walkthrough/",
+    "label": "Enter Ek Balam",
+    "note": "Development preview, about 16 MB. Works best on a computer with a mouse and keyboard. Phones can use touch."
+   },
+   "sections": [
+    {
+     "heading": "A Maya great city",
+     "html": "<p>This interactive project seeks to make Ek Balam's urban landscape intelligible as an inhabited place rather than simply a collection of excavated monuments. It combines archaeological research, reconstructed architecture, spatial interpretation and AI-assisted visualization.</p>"
+    },
+    {
+     "heading": "Explore the city",
+     "html": "<dl class=\"defs\"><div><dt>Acropolis</dt><dd>Discover the monumental complex and its architectural context.</dd></div><div><dt>Oval Palace</dt><dd>Examine the distinctive building form and interpretation.</dd></div><div><dt>Plazas and settlement</dt><dd>Consider the relationship between public spaces, residences and circulation.</dd></div><div><dt>Ballcourt</dt><dd>Explore the architecture associated with a central element of Maya social and ceremonial life.</dd></div><div><dt>Inscriptions and monuments</dt><dd>Examine how surviving evidence informs our understanding.</dd></div></dl>"
+    },
+    {
+     "gallery": [
+      {
+       "src": "/assets/worlds/ek-balam/facade.webp",
+       "small": "/assets/worlds/ek-balam/facade-800.webp",
+       "alt": "White carved plaster facade with a monster-mouth doorway and seated figures",
+       "caption": "Sak Xok Naah, the white stucco facade on the Acropolis"
+      },
+      {
+       "src": "/assets/worlds/ek-balam/ball-court.webp",
+       "small": "/assets/worlds/ek-balam/ball-court-800.webp",
+       "alt": "Ball court with sloping stone benches and stone rings set high in the walls",
+       "caption": "Ball court, with players in the alley"
+      },
+      {
+       "src": "/assets/worlds/ek-balam/entrance-gate.webp",
+       "small": "/assets/worlds/ek-balam/entrance-gate-800.webp",
+       "alt": "Four-way stone gate with corbelled vaults and paved ramps",
+       "caption": "Entrance arch where the causeway arrives"
+      },
+      {
+       "src": "/assets/worlds/ek-balam/twins.webp",
+       "small": "/assets/worlds/ek-balam/twins-800.webp",
+       "alt": "Two matching temples side by side on one stone platform",
+       "caption": "The Twins, two temples on one platform"
+      },
+      {
+       "src": "/assets/worlds/ek-balam/oval-palace.webp",
+       "small": "/assets/worlds/ek-balam/oval-palace-800.webp",
+       "alt": "Tiered palace with curved upper levels and a broad central stair",
+       "caption": "Oval Palace"
+      },
+      {
+       "src": "/assets/worlds/ek-balam/from-the-air.webp",
+       "small": "/assets/worlds/ek-balam/from-the-air-800.webp",
+       "alt": "Aerial view of the walled center with causeways leading out among house mounds",
+       "caption": "The walled center and its causeways from the south"
+      },
+      {
+       "src": "/assets/worlds/ek-balam/from-above.webp",
+       "small": "/assets/worlds/ek-balam/from-above-800.webp",
+       "alt": "Straight-down view of the walled center, causeways and surrounding house platforms, north at the top",
+       "caption": "The site from above, north at the top"
+      }
+     ],
+     "heading": "Inside the current build",
+     "note": "Screenshots of the reconstruction in progress, December 2026. Forms, colors and planting include interpretation."
+    },
+    {
+     "heading": "Two historical perspectives",
+     "html": "<p>The developing reconstruction offers a principal view around 800 CE and a comparative snapshot around 1000 CE. The intent is to explore changes in the site's architecture and occupation over time, without treating every element of either reconstruction as historically certain.</p>"
+    }
+   ],
+   "evidence": {
+    "html": "<p>A building's footprint may be based on a survey while its height, roofing, decoration or color remains uncertain. Use evidence notes to see how specific elements were reconstructed, which sources inform them, and where interpretation was necessary.</p>",
+    "categories": true,
+    "note": "The current walkthrough uses three simpler labels: surveyed or published, described but partly estimated, and filled in. Select “How sure are we?” inside it to see them on each building."
+   },
+   "about": {
+    "heading": "About the reconstruction",
+    "html": "<p>Project lead: John Carlton, with personal field-mapping experience at Ek Balam in 1994–95. AI-assisted 3D development and archaeological interpretation. This is an independent interpretive digital project, not an official reconstruction or institutional endorsement.</p><p>Figures and some props are AI-assisted 3D models.</p>"
+   },
+   "sources": [
+    {
+     "text": "Proyecto Ek Balam, Preliminary Report on the 1994 Field Season. Report submitted to the National Science Foundation in partial fulfillment of Research Grant SBR-9321603"
+    },
+    {
+     "text": "Site center plan, modified after Bey and Ringle 1989, and Vargas de la Peña and Castillo Borges 1999"
+    },
+    {
+     "text": "Vargas de la Peña and Castillo Borges 1999, Arqueología Mexicana 37",
+     "url": "https://arqueologiamexicana.mx/mexico-antiguo/ek-balam-ciudad-que-empieza-revelar-sus-secretos"
+    },
+    {
+     "text": "Lacadena García-Gallo 2004, The Glyphic Corpus from Ek’ Balam",
+     "url": "https://www.famsi.org/reports/01057/"
+    },
+    {
+     "text": "INAH, Ek’ Balam site page",
+     "url": "https://lugares.inah.gob.mx/en/node/4401"
+    },
+    {
+     "text": "OpenStreetMap contributors, position cross-check",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "sourcesNote": "The walkthrough lists the sources used for each building.",
+   "passport": {
+    "heading": "Your first Maya Passport stamp",
+    "html": "<p>Ek Balam is proposed as the first ArchAIology Explorer integration with Oikoumene. In the hosted beta, visitors will be able to record their exploration in a persistent Passport. Stamps are not currently available.</p>"
+   },
+   "next": [
+    [
+     "Learn about the Explorer Passport",
+     "/oikoumene/passport/"
+    ],
+    [
+     "Return to reconstructed worlds",
+     "/worlds/"
+    ]
+   ],
+   "directoryImage": {
+    "src": "/assets/worlds/ek-balam/from-the-air.webp",
+    "small": "/assets/worlds/ek-balam/from-the-air-800.webp",
+    "alt": "Aerial view of the walled center with causeways leading out among house mounds",
+    "caption": "Development screenshot of the walled center and its causeways, December 2026. Planting and many details are conjectural."
+   }
+  },
+  {
+   "slug": "pompeii",
+   "title": "Pompeii",
+   "era": "BCE",
+   "year": 69,
+   "astronomicalYear": -68,
+   "displayDate": "69 BCE",
+   "region": "Campania, Italy",
+   "period": "Late Roman Republic",
+   "status": "planned",
+   "route": "/worlds/pompeii/",
+   "summary": "A Roman city before the famous eruption of 79 CE, reconstructed in an earlier Republican setting. Our first proposed historical roleplaying pilot.",
+   "action": "View project",
+   "seo": {
+    "title": "Pompeii, 69 BCE | ArchAIology Worlds",
+    "description": "A planned reconstruction of Republican Pompeii, and the first proposed Oikoumene historical roleplaying pilot."
+   },
+   "image": null,
+   "walkthrough": null,
+   "sections": [
+    {
+     "heading": "Before the famous eruption",
+     "html": "<p>Pompeii is often encountered through the last moments of its history in 79 CE. This proposed reconstruction sets the city in an earlier historical context: the world of the Late Roman Republic.</p><p>The project will explore how ancient streets, homes, commercial spaces, religious institutions and civic life could form a meaningful digital environment. The reconstruction is planned as a historical interpretation informed by archaeology, not a claim that the precise appearance of every building in 69 BCE is known.</p>"
+    },
+    {
+     "heading": "A city you can inhabit",
+     "html": "<p>Pompeii is proposed as the first ArchAIology environment to implement Oikoumene's historical RPG architecture. Planned interactions include:</p><ul><li>Explore streets, public spaces and neighborhoods.</li><li>Encounter historically contextualized inhabitants.</li><li>Practice commerce, persuasion and investigation.</li><li>Develop a character through the shared RPG framework.</li><li>Record discoveries, obligations and personal experiences.</li></ul><p class=\"notice\">These features are planned. The Roman rules and local Campania reference tests exist as development prototypes, not a publicly playable Pompeii world.</p>"
+    },
+    {
+     "heading": "The Roman Republic as a shared setting",
+     "html": "<p>Pompeii will form part of a proposed connected Campanian milieu with Herculaneum. Shared historical rules and compatible world definitions are intended to let authorized character journeys persist beyond any individual city.</p>"
+    }
+   ],
+   "evidence": {
+    "heading": "Sources and reconstruction",
+    "html": "<p>Source notes and evidence classifications will be published with the reconstruction. Archaeological findings dating to later phases will not automatically be treated as evidence of the city's exact appearance in 69 BCE.</p>",
+    "categories": false
+   },
+   "sources": [],
+   "next": [
+    [
+     "View Herculaneum project",
+     "/worlds/herculaneum/"
+    ],
+    [
+     "Discover Oikoumene",
+     "/oikoumene/"
+    ]
+   ]
+  },
+  {
+   "slug": "herculaneum",
+   "title": "Herculaneum",
+   "era": "BCE",
+   "year": 69,
+   "astronomicalYear": -68,
+   "displayDate": "69 BCE",
+   "region": "Campania, Italy",
+   "period": "Late Roman Republic",
+   "status": "planned",
+   "route": "/worlds/herculaneum/",
+   "summary": "A proposed coastal Campanian environment and companion to Pompeii, intended to explore historical continuity between distinct settlements.",
+   "action": "View project",
+   "seo": {
+    "title": "Herculaneum, 69 BCE | ArchAIology Worlds",
+    "description": "A planned coastal Campanian reconstruction and future companion to the Oikoumene Pompeii roleplaying pilot."
+   },
+   "image": null,
+   "walkthrough": null,
+   "sections": [
+    {
+     "heading": "Another perspective on Roman Campania",
+     "html": "<p>This planned reconstruction explores Herculaneum as a coastal settlement during the Late Roman Republic. In contrast to an isolated virtual museum, the project will investigate how a historical environment can participate in a wider network of related places.</p><p>The approach is deliberately cautious: the celebrated remains preserved by the eruption of 79 CE do not provide a complete picture of the settlement in 69 BCE. Earlier phases, comparative material and reconstruction uncertainty will be distinguished in the evidence notes.</p>"
+    },
+    {
+     "heading": "From one world to another",
+     "html": "<p>Our proposed Campania pilot will test a persistent historical character's journey between Pompeii and Herculaneum. The aim is to carry the appropriate character state, skills, possessions and journal through an authorized transfer — not simply transport a generic avatar into another map.</p><p class=\"notice\">The world and transfer functionality are under development. No live portal is currently offered.</p>"
+    },
+    {
+     "heading": "A connected historical landscape",
+     "html": "<p>Explore the planned companion world and learn how the Oikoumene platform is designed to connect compatible historical environments.</p>"
+    }
+   ],
+   "evidence": null,
+   "sources": [],
+   "next": [
+    [
+     "View Pompeii project",
+     "/worlds/pompeii/"
+    ],
+    [
+     "Explore the Oikoumene vision",
+     "/oikoumene/"
+    ]
+   ]
+  }
+ ]
+}
