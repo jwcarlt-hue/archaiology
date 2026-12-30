@@ -44,7 +44,7 @@ img{display:block;max-width:100%;}
 .nav-burger-icon{width:14px;height:10px;position:relative;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor;}
 .nav-burger-icon::after{content:'';position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%);}
 .nav-phone{display:none;}
-@media(max-width:760px){
+@media(max-width:1040px){
   .masthead .nav-link:not(.nav-burger),.masthead .nav-group{display:none !important;}
   .nav-burger{display:inline-flex;}
   .nav-phone.open{display:block;position:fixed;left:0;right:0;z-index:2000;overflow-y:auto;
@@ -361,6 +361,8 @@ footer a{color:var(--smoke);}
   <a class="nav-link" href="news.html">News</a>
   <a class="nav-link" href="map.html">Atlas</a>
   <a class="nav-link active" href="agora.html" aria-current="page">Living Agora</a>
+  <a class="nav-link" href="worlds/">3D Worlds</a>
+  <a class="nav-link" href="oikoumene/">Oikoumene</a>
   <div class="nav-group">
     <button class="nav-link nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-regions">Regions<span class="nav-caret" aria-hidden="true"></span></button>
     <div class="nav-menu" id="nav-regions">
@@ -397,6 +399,8 @@ footer a{color:var(--smoke);}
   <a class="nav-phone-link" href="news.html">News</a>
   <a class="nav-phone-link" href="map.html">Atlas</a>
   <a class="nav-phone-link active" href="agora.html" aria-current="page">Living Agora</a>
+  <a class="nav-phone-link" href="worlds/">3D Worlds</a>
+  <a class="nav-phone-link" href="oikoumene/">Oikoumene</a>
   <div class="nav-phone-group">Regions</div>
   <a class="nav-phone-link" href="luwian.html">Anatolia</a>
   <a class="nav-phone-link" href="maya_inscriptions.html">Mundo Maya</a>
@@ -2524,7 +2528,7 @@ document.addEventListener('click', e => e.isTrusted && document.querySelectorAll
   panel.addEventListener('click', e => e.stopPropagation());
   document.addEventListener('click', e => { if (e.isTrusted) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
-  matchMedia('(min-width: 761px)').addEventListener('change', m => { if (m.matches) set(false); });
+  matchMedia('(min-width: 1041px)').addEventListener('change', m => { if (m.matches) set(false); });
 })();
 </script>
 </body>

@@ -106,13 +106,13 @@ a{text-decoration:none;color:inherit;}
 .footer a{color:var(--ochre);}
 </style>
 <style>
-/* ── Phone menu (below 760px the bar collapses to logo + Menu; see site-navigation.md) ── */
+/* ── Phone and tablet menu (below 1040px the bar collapses to logo + Menu; see site-navigation.md) ── */
 .nav-burger{display:none;background:none;border:0;cursor:pointer;align-items:center;gap:.45rem;padding:0;margin-left:auto;font-family:var(--sans);}
 .nav-burger-icon{width:14px;height:10px;position:relative;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor;}
 .nav-burger-icon::after{content:'';position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%);}
 .nav-phone{display:none;}
 #nav-more.nav-menu{left:auto;right:-.9rem;}   /* More opens leftward even when the phone Menu button follows it */
-@media(max-width:760px){
+@media(max-width:1040px){
   .masthead .nav-link:not(.nav-burger),.masthead .nav-group,.masthead-right{display:none !important;}
   .nav-burger{display:inline-flex;}
   .nav-phone.open{display:block;position:fixed;left:0;right:0;z-index:2000;overflow-y:auto;
@@ -136,6 +136,8 @@ a{text-decoration:none;color:inherit;}
   <a class="nav-link" href="news.html">News</a>
   <a class="nav-link" href="map.html">Atlas</a>
   <a class="nav-link" href="agora.html">Living Agora</a>
+  <a class="nav-link" href="worlds/">3D Worlds</a>
+  <a class="nav-link" href="oikoumene/">Oikoumene</a>
   <div class="nav-group">
     <button class="nav-link nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-regions">Regions<span class="nav-caret" aria-hidden="true"></span></button>
     <div class="nav-menu" id="nav-regions">
@@ -174,6 +176,8 @@ a{text-decoration:none;color:inherit;}
   <a class="nav-phone-link" href="news.html">News</a>
   <a class="nav-phone-link" href="map.html">Atlas</a>
   <a class="nav-phone-link" href="agora.html">Living Agora</a>
+  <a class="nav-phone-link" href="worlds/">3D Worlds</a>
+  <a class="nav-phone-link" href="oikoumene/">Oikoumene</a>
   <div class="nav-phone-group">Regions</div>
   <a class="nav-phone-link" href="luwian.html">Anatolia</a>
   <a class="nav-phone-link" href="maya_inscriptions.html">Mundo Maya</a>
@@ -495,7 +499,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') document.act
   panel.addEventListener('click', e => e.stopPropagation());
   document.addEventListener('click', e => { if (e.isTrusted) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
-  matchMedia('(min-width: 761px)').addEventListener('change', m => { if (m.matches) set(false); });
+  matchMedia('(min-width: 1041px)').addEventListener('change', m => { if (m.matches) set(false); });
 })();
 </script>
 </body>
