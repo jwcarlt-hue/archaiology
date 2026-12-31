@@ -789,7 +789,7 @@
     0
    ],
    "r": 8,
-   "text": "Stela 1 was set up in January 840, so in 800 this platform stands without it. Switch to c. 1000 to see it. It shows the king K'uh...nal, with Ukit Kan Le'k Tok' above him as an ancestor. The carving is a placeholder pattern, not a copy.",
+   "text": "Stela 1 was set up in January 840, so in 800 this platform stands without it. Switch to c. 1000 to see it. It shows the king K'uh...nal, with Ukit Kan Le'k Tok' above him as an ancestor. The front follows the published drawing of the carving. Its colors and exact height are a reconstruction, and the long inscription on the back is not shown yet.",
    "sources": [
     "plan",
     "lacadena"
@@ -1070,6 +1070,21 @@
     ]
    ]
   },
+  {
+  "id": "stela-1",
+  "model": "models/stela1.glb",
+  "height": 2.95,
+  "from": 1000,
+  "solid": 0.6,
+  "at": [
+   [
+    8.5,
+    0.95,
+    158.5,
+    0
+   ]
+  ]
+ },
   {
    "id": "ring",
    "model": "models/ring.glb",

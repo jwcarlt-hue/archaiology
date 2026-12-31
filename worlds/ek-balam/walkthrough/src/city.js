@@ -140,7 +140,7 @@ const build = {
   s10(k, s, late) { k.at(0, 0, W, 0, () => { const w = s.d/2, d = s.w/2; k.box('plaster', -w, w, 0, 2.5, -d, d, { batter: .7, capMat: 'floor' }); k.box('red', -w + 1.2, w - 1.2, 2.5, s.h, -d + 1, d - 1.6, { batter: .5, capMat: 'floor' }); k.stair('plaster', -7, 7, 0, s.h, d + 4.6, d - 1.6, { sides: 1 });
       for (const e of [-1, 1]) k.oval('stone', 3.4, 2.6, 0, 3.4, { x: e*(w - 2), z: d, batter: .4 }); k.box('plaster', -.9, .9, s.h, s.h + .7, d - 6, d - 4.6);
       if (late) k.at(0, -d + 5, 0, s.h, () => k.range({ w: 9, d: 5, h: 3.4, n: 1, mat: 'plaster', frieze: false })); }); },
-  stela1(k, s, late) { k.box('plaster', -4, 4, 0, .5, -4, 4, { batter: .1, capMat: 'floor' }); k.box('plaster', -2.6, 2.6, .5, .95, -2.6, 2.6, { batter: .1, capMat: 'floor' }); if (late) { k.box('glyph', -.65, .65, .95, 3.9, -.24, .24, { batter: .03 }); k.box('stone', -.45, .45, .95, 1.4, 1.2, 1.9); } },
+  stela1(k) { k.box('plaster', -4, 4, 0, .5, -4, 4, { batter: .1, capMat: 'floor' }); k.box('plaster', -2.6, 2.6, .5, .95, -2.6, 2.6, { batter: .1, capMat: 'floor' }); },
   oval(k, s) { k.at(0, 0, N, 0, () => { // drawn 44 wide, scaled to the surveyed footprint; faces north, onto the plaza
       const H = [3.8, 6.8, 9.6, 12.2, 14.2], cope = (a, b, y) => k.oval('plaster', a, b, y - .26, y + .01, { p: 2.7, z: -1, col: false, ao: 0, capMat: 'slab' }); k.box('rubble', -18, 18, 0, H[0], -13, 11, { capMat: 'slab' });
       const wing = (w, n) => { k.range({ w, d: 4.6, h: H[0], n, mat: 'ashlar', upper: 'redash', frieze: false, slim: true }); cordon(k, w/2, 2.3, 2.12, { double: true }); cordon(k, w/2, 2.3, 3.32, { out: .22, h: .28 }); };
