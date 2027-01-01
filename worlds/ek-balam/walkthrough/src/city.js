@@ -116,8 +116,10 @@ const build = {
       for (const x of [-16, 16]) { k.box('red', x - 14.5, x + 14.5, H, H + 3, -19, -7, { batter: .5, capMat: 'floor' }); k.stair('plaster', x - 3, x + 3, H, H + 3, -3.4, -7.4, { sides: .5 }); k.at(x, -14, 0, H + 3, () => k.range({ w: 25, d: 7, h: 5, n: 4 })); }
       k.at(33, 9, W, H, () => k.range({ w: 7, d: 5, h: 4, n: 1 })); }); },
   s3(k, s) { k.at(0, 0, W, 0, () => { const hw = s.d/2, hd = s.w/2, H = 19; terraces(k, hw, hd, 3.4, 2, 6, H, s.tier); k.tier = 3; k.stair('plaster', -10.5, 10.5, 0, H, hd + 13, hd - 10.4, { sides: 1.2 }); k.at(0, -2.5, 0, H, () => k.range({ w: 52, d: 7.5, h: 5, n: 7 })); }); },
-  sweatbath(k) { k.box('plaster', -6, 6, 0, .9, -4, 4, { batter: .1, capMat: 'floor' }); k.at(0, 0, N, 0, () => { k.stair('plaster', -2.5, 2.5, 0, .9, 5, 4); k.at(0, -1.2, 0, .9, () => k.range({ w: 9, d: 4.4, h: 3, n: 1, mat: 'plaster', frieze: false })); });
-    k.at(11, 0, 0, 0, () => { k.oval('stone', 3.6, 3.6, 0, .45, { batter: .1 }); k.oval('plaster', 2.8, 2.8, .45, 1.9, { batter: .15 }); k.geo('plaster', new THREE.SphereGeometry(2.65, 24, 10, 0, 7, 0, E), 0, 1.9, 0, { sy: .55 }); k.box('inner', -.45, .45, .45, 1.35, -2.95, -2.6, { col: false }); }); k.box('stone', 6.9, 8, 0, 1.1, 1, 2.2); },
+  sweatbath(k) { // the bath house and domed steam room load as models (see props in site.json); these are the shapes you walk into
+    k.at(0, 0, N, 0, () => { k.collide('box', -2.7, 4.5, 0, .58, 4.7, 6); k.collide('box', -4.4, 4.4, 0, 1.15, -5.9, 4.85); k.collide('box', -4, 3, 1.15, 4.6, -5.2, 1.25); k.collide('box', 2.9, 4.4, 1.15, 3, -4.8, -2.2); });
+    k.at(11, 0, N, 0, () => { k.collide('oval', -3.55, 3.55, 0, .6, -3.55, 3.55, { p: 2 }); k.collide('oval', -2.75, 2.75, .6, 3.7, -2.75, 2.75, { p: 2 }); });
+    k.box('ashlar', 5.4, 6.5, 0, 1.05, 1, 2.2, { batter: .05 }); k.box('slab', 5.32, 6.58, 1.05, 1.2, .92, 2.28, { col: false }); }, // small firebox west of the steam room
   ballcourt(k) { // alley runs north to south; low bench, long paved apron, then a coursed vertical wall, as the standing court shows
     k.box('floor', -3.5, 3.5, 0, .06, -13, 13, { col: false });
     for (const s of [-1, 1]) k.at(s * 3.5, 0, s > 0 ? W : E, 0, () => { const L = 11, q = { col: false, ao: 0 }; // front faces the alley

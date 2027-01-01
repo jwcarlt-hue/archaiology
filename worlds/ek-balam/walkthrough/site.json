@@ -694,7 +694,7 @@
     43,
     3.5
    ],
-   "text": "A two-level bath house facing the Acropolis with a round, probably domed, steam room beside it.",
+   "text": "A two-level bath house facing the Acropolis, with a round steam room and a small stone firebox beside it. The dome is reconstructed. Both buildings are supplied 3D models, so their heights and red bands are estimates.",
    "sources": [
     "cook4",
     "vargas"
@@ -993,6 +993,34 @@
    ]
   },
   {
+   "id": "steam-bath",
+   "model": "models/steambath.glb",
+   "height": 4.75,
+   "tier": 2,
+   "at": [
+    [
+     -3.7,
+     0,
+     54.9,
+     3.14159
+    ]
+   ]
+  },
+  {
+   "id": "steam-room",
+   "model": "models/steamroom.glb",
+   "height": 3.86,
+   "tier": 2,
+   "at": [
+    [
+     7.3,
+     0,
+     54.9,
+     3.14159
+    ]
+   ]
+  },
+  {
    "id": "ajaw",
    "model": "models/ajaw.glb",
    "height": 1.78,
@@ -1071,20 +1099,20 @@
    ]
   },
   {
-  "id": "stela-1",
-  "model": "models/stela1.glb",
-  "height": 2.95,
-  "from": 1000,
-  "solid": 0.6,
-  "at": [
-   [
-    8.5,
-    0.95,
-    158.5,
-    0
+   "id": "stela-1",
+   "model": "models/stela1.glb",
+   "height": 2.95,
+   "from": 1000,
+   "solid": 0.6,
+   "at": [
+    [
+     8.5,
+     0.95,
+     158.5,
+     0
+    ]
    ]
-  ]
- },
+  },
   {
    "id": "ring",
    "model": "models/ring.glb",
@@ -3467,5 +3495,23 @@
   "rot": -0.16,
   "hx": 2.7,
   "hz": 9.5
- }
+ },
+ "children": [
+  {
+   "id": "boy",
+   "near": "models/boy.glb",
+   "far": "models/boy-far.glb",
+   "height": 1.25,
+   "stride": 0.42,
+   "n": 4
+  },
+  {
+   "id": "girl",
+   "near": "models/girl.glb",
+   "far": "models/girl-far.glb",
+   "height": 1.22,
+   "stride": 0.26,
+   "n": 4
+  }
+ ]
 }
