@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ORIGIN = "https://archaiology.org"
 WORLDS = json.loads((ROOT / "data/worlds.json").read_text("utf-8"))["worlds"]
+PILOTS = [w for w in WORLDS if w.get("oikoumenePilot", True)]  # shown on the Registry and Passport pages
 STATUS = {"in-development": "In development", "planned": "Planned", "available": "Available"}
 
 EXPLORE = [("Home", "/index.html"), ("News", "/news.html"), ("Atlas", "/map.html"), ("Living Agora", "/agora.html"), ("3D Worlds", "/worlds/"), ("Oikoumene", "/oikoumene/")]
@@ -222,12 +223,12 @@ def oik_registry():
     return oik("/oikoumene/registry/", "World Registry", "Universal World Registry | Oikoumene", "Discover historical worlds and their integration status through the developing Oikoumene Universal World Registry.",
         "Discover the inhabited world.", "The Oikoumene Universal World Registry is designed to connect independently created historical environments. Find places by era, region and available experience — from a simple immersive walkthrough to a fully connected historical roleplaying world.", [
         split("Registry status", "<p>The hosted Registry is in development. The following are ArchAIology's proposed pilot projects, not independently registered or creator-verified world listings.</p>"),
-        f'<section class="section tint"><div class="wrap"><h2>ArchAIology pilot projects</h2>{filt}<div class="cards even">{"".join(map(world_card, WORLDS))}</div></div></section>',
+        f'<section class="section tint"><div class="wrap"><h2>ArchAIology pilot projects</h2>{filt}<div class="cards even">{"".join(map(world_card, PILOTS))}</div></div></section>',
         split("How worlds participate", dl(levels) + "<p>Integration level describes technical capabilities, not archaeological quality or publisher identity verification. Publication does not mean a world is historically certified or authorized to award gameplay benefits.</p>"),
         split("Build a world?", "<p>Independent creators will be able to submit worlds through the future creator portal. You do not need to use a particular game engine.</p>" + actions([("Creator resources", "/oikoumene/creators/")]), True)])
 
 def oik_passport():
-    stamps = "".join(f'<li><span>{w["title"]}<small>Proposed</small></span></li>' for w in WORLDS)
+    stamps = "".join(f'<li><span>{w["title"]}<small>Proposed</small></span></li>' for w in PILOTS)
     preview = f'''<section class="section tint"><div class="wrap"><h2>Sample Explorer Passport</h2><p class="preview-label">Design preview. Not a real account.</p>
 <div class="passport"><div class="cover">{GLOBE.replace('class="globe" ', "")}<div><b>Explorer Passport</b><br><span>Oikoumene</span></div></div>
 <div class="leaf"><p class="name">Marcus Valerius</p><p>Illustrative alias</p><ul class="stamps" aria-label="Sample destinations">{stamps}</ul><p>These are proposed collection destinations, not earned stamps or account records.</p></div></div></div></section>'''

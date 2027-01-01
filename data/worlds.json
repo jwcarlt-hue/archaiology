@@ -149,6 +149,135 @@
    }
   },
   {
+   "slug": "coba",
+   "title": "Cobá",
+   "era": "CE",
+   "year": 800,
+   "astronomicalYear": 800,
+   "displayDate": "800 CE",
+   "region": "Quintana Roo, Mexico",
+   "period": "Classic Maya",
+   "status": "in-development",
+   "oikoumenePilot": false,
+   "route": "/worlds/coba/",
+   "summary": "A great Maya city built around lakes and joined by raised white roads. Explore a first reconstruction of Nohoch Mul, La Iglesia, the ball courts, the carved stelae and the causeways between them, laid out from lidar and published site plans.",
+   "action": "View reconstruction",
+   "seo": {
+    "title": "Cobá, 800 CE | ArchAIology Worlds",
+    "description": "Walk a developing 3D reconstruction of Cobá, Quintana Roo, around 800 CE: Nohoch Mul, La Iglesia, the lakes and the sacbe causeways, with notes on what is known and what is filled in."
+   },
+   "image": {
+    "src": "/assets/worlds/coba/nohoch.webp",
+    "small": "/assets/worlds/coba/nohoch-800.webp",
+    "alt": "Tall red and cream stepped pyramid with a broad stair, seen across an open plaza with people, in the 3D reconstruction",
+    "caption": "Development screenshot of Nohoch Mul, December 2026. Colors and the temple on top are conjectural."
+   },
+   "shareImage": "/assets/worlds/coba/share.jpg",
+   "walkthrough": {
+    "url": "/worlds/coba/walkthrough/",
+    "label": "Enter Cobá",
+    "note": "Development preview, about 13 MB. Works best on a computer with a mouse and keyboard. Phones can use touch."
+   },
+   "sections": [
+    {
+     "heading": "A city of lakes and white roads",
+     "html": "<p>Cobá grew up around a group of lakes in the forest of the northeastern Yucatán Peninsula. Its building groups are spread over several square kilometers and linked by sacbeob, raised roads of stone and plaster. The longest, Sacbe 1, runs about 100 kilometers west to Yaxuná.</p><p>This reconstruction imagines the city around 800 CE, twenty years after the date carved on Stela 20, one of its last dated monuments.</p>"
+    },
+    {
+     "heading": "Explore the city",
+     "html": "<dl class=\"defs\"><div><dt>Nohoch Mul</dt><dd>Climb the tallest pyramid in northern Yucatán, about 42 meters high, for a view across the city.</dd></div><div><dt>La Iglesia and the palace complex</dt><dd>Cross the Great Plaza to a nine-tiered pyramid and the courts beside the lake.</dd></div><div><dt>Ball courts</dt><dd>See two courts with sloping playing walls and stone rings.</dd></div><div><dt>Macanxoc Group</dt><dd>Follow the widest causeway to a terrace of carved stelae from the 600s.</dd></div><div><dt>Xaibé</dt><dd>Visit the rounded building near the meeting of several causeways. Its purpose is unknown.</dd></div></dl>"
+    },
+    {
+     "gallery": [
+      {
+       "src": "/assets/worlds/coba/iglesia.webp",
+       "small": "/assets/worlds/coba/iglesia-800.webp",
+       "alt": "Stepped pyramid and palace terraces beside a wide plaza, with a lake behind",
+       "caption": "La Iglesia and the palace complex, beside Lake Macanxoc"
+      },
+      {
+       "src": "/assets/worlds/coba/ball-court.webp",
+       "small": "/assets/worlds/coba/ball-court-800.webp",
+       "alt": "Players in the alley of a ball court with sloping stone walls and a ring high on each side",
+       "caption": "Ball court in the Cobá Group"
+      },
+      {
+       "src": "/assets/worlds/coba/stelae.webp",
+       "small": "/assets/worlds/coba/stelae-800.webp",
+       "alt": "Carved stone slab on a low stepped platform with a red pyramid behind",
+       "caption": "A stela in the Macanxoc Group. The carving is a stand-in, not a copy"
+      },
+      {
+       "src": "/assets/worlds/coba/from-the-air.webp",
+       "small": "/assets/worlds/coba/from-the-air-800.webp",
+       "alt": "Aerial view of a plaza, pyramids and terraces on a strip of land between two lakes",
+       "caption": "The Cobá Group between its two lakes"
+      },
+      {
+       "src": "/assets/worlds/coba/group-d.webp",
+       "small": "/assets/worlds/coba/group-d-800.webp",
+       "alt": "Open plaza with a ball court, long buildings and small pyramids, and a tall pyramid in the distance",
+       "caption": "Group D, looking toward Nohoch Mul"
+      }
+     ],
+     "heading": "Inside the current build",
+     "note": "Screenshots of the reconstruction in progress, December 2026. Forms, colors and planting include interpretation."
+    },
+    {
+     "heading": "What was there in 800?",
+     "html": "<p>Several features that visitors see at Cobá today were added centuries later. The temple with diving gods on Nohoch Mul, the shrine on La Iglesia and the painted temple of the Conjunto Pinturas are all Postclassic, so they are left out of this view. Where a building needed something in their place, the replacement is a guess and is labeled as one.</p>"
+    }
+   ],
+   "evidence": {
+    "html": "<p>The outlines of the central groups are traced from a lidar map. The Macanxoc Group, the far lakeshores and the southern causeways come from a published site plan, and may be off by up to about 25 meters. Most heights, rooms, temples on top of the pyramids, and colors are interpretation. The market stalls are imagined.</p>",
+    "categories": true,
+    "note": "The current walkthrough uses three simpler labels: mapped or published, described or partly estimated, and filled in. Select “How sure are we?” inside it to see them on each building."
+   },
+   "about": {
+    "heading": "About the reconstruction",
+    "html": "<p>Project lead: John Carlton. AI-assisted 3D development and archaeological interpretation. This is an independent interpretive digital project, not an official reconstruction or institutional endorsement.</p><p>Figures and some props are AI-assisted 3D models.</p>"
+   },
+   "sources": [
+    {
+     "text": "Lidar map of central Cobá"
+    },
+    {
+     "text": "Site plan of Cobá with numbered sacbeob, and plan of the Cobá Group after Thompson et al. 1932"
+    },
+    {
+     "text": "Peabody Museum, Corpus of Maya Hieroglyphic Inscriptions: Coba",
+     "url": "https://peabody.harvard.edu/coba"
+    },
+    {
+     "text": "INAH mini-guide 69, Cobá",
+     "url": "https://www.difusion.inah.gob.mx/images/guias/69_coba.pdf"
+    },
+    {
+     "text": "David Stuart, notes on the rulers of Coba",
+     "url": "https://www.mesoweb.com/stuart/notes/Coba.pdf"
+    },
+    {
+     "text": "Study of Sacbe 1 and lidar around Cobá, Cambridge University Press",
+     "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+    },
+    {
+     "text": "OpenStreetMap contributors, lake and building cross-check",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "sourcesNote": "The walkthrough lists the sources used for each place.",
+   "next": [
+    [
+     "Visit Ek Balam",
+     "/worlds/ek-balam/"
+    ],
+    [
+     "Return to reconstructed worlds",
+     "/worlds/"
+    ]
+   ]
+  },
+  {
    "slug": "pompeii",
    "title": "Pompeii",
    "era": "BCE",
